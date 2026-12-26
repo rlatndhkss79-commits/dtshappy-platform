@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rlatndhkss79-commits.github.io/dtshappy-platform/sitemap.xml
