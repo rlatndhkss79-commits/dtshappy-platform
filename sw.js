@@ -5,7 +5,7 @@
  * · 외부 요청(뉴스룸·릴레이·공식 홈페이지)은 가로채지 않는다.
  * · 내용을 크게 바꿔 배포할 때는 아래 CACHE_NAME 버전 이름만 올리면 된다.
  */
-var CACHE_NAME = 'dtshappy-platform-v1.0.0-2026-12-26';
+var CACHE_NAME = 'dtshappy-platform-v1.1.0-2026-12-29';
 var NETWORK_TIMEOUT = 2500;
 var SHELL = [
   './',
