@@ -12,7 +12,7 @@
   "orientation": "any",
   "background_color": "#FAF8F3",
   "theme_color": "#234E3F",
-  "categories": ["education", "lifestyle", "health"],
+  "categories": ["education", "lifestyle"],
   "icons": [
     {
       "src": "./icon-192.png",
@@ -59,9 +59,9 @@
       "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
-      "name": "기업 ESG · 지자체 협력 문의",
-      "short_name": "함께하기",
-      "url": "./index.html#esg",
+      "name": "기업 ESG · 지자체 3분 팩트",
+      "short_name": "ESG 팩트",
+      "url": "./esg/",
       "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]

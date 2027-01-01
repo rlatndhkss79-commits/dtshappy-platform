@@ -1,32 +1,52 @@
 사단법인 디티에스행복들고나 · 경계선지능 전 생애 통합 플랫폼 (PWA)
 ================================================================
-버전: v1.1.0 · 2026-12-29
+버전: v1.2.1 (v1.2.0 P0 교정판) · 2027-01-01
 배포 주소: https://rlatndhkss79-commits.github.io/dtshappy-platform/
 
 ■ 무엇인가요
   경계선지능(느린학습자) 아동·청소년·청년과 가족, 교사, 기업·지자체를 위한 무료 정적 웹앱(PWA)입니다.
   인터넷만 있으면 누구나 열 수 있고, 스마트폰 홈 화면에 앱처럼 설치(오프라인 캐시)할 수 있습니다.
-  외부 라이브러리·외부 글꼴·서버가 필요 없는 단일 index.html 구조입니다.
+  외부 라이브러리·외부 글꼴·서버가 필요 없는 자체 완결형 정적 HTML 구조입니다.
 
 ■ 구성 파일
-  index.html               화면·스타일·동작 전체 (자체 완결형 단일 파일)
-  manifest.webmanifest     앱 이름·아이콘·바로가기(shortcuts) 정보
-  sw.js                    서비스 워커 (오프라인 캐시. 내용 변경 시 CACHE_NAME 버전을 올려 주세요)
-  icon-192.png             앱 아이콘 192
-  icon-512.png             앱 아이콘 512
-  icon-maskable-512.png    마스커블 아이콘 512 (안드로이드 적응형)
-  apple-touch-icon-180.png 아이폰 홈 화면 아이콘 180
-  favicon-192.png          파비콘
-  og-image.png             공유 미리보기 이미지 1200×630
-  robots.txt / sitemap.xml 검색엔진 안내
-  .nojekyll                GitHub Pages에서 Jekyll 처리 건너뛰기 (삭제하지 마세요)
-  README.txt               이 문서
-  qa_platform_*.png        모바일·데스크톱 QA 스크린샷 3장
+  index.html                     메인 통합 플랫폼 (화면·스타일·동작 전체)
+  esg/index.html                 기업 ESG · 지자체 파트너십 3분 팩트 페이지 (국문/영문 복사·1장 PDF 인쇄)
+  newsletter/2027-01/index.html  소식지 제1호(2027 신년호) 검색 색인용 HTML 페이지
+  manifest.webmanifest           앱 이름·아이콘·바로가기(shortcuts) 정보
+  sw.js                          서비스 워커 (오프라인 캐시. 내용 변경 시 CACHE_NAME 버전을 올려 주세요)
+  icon-192.png / 512 / maskable  앱 아이콘 세트
+  apple-touch-icon-180.png       아이폰 홈 화면 아이콘 180
+  favicon-192.png / og-image.png 파비콘 및 공유 미리보기 이미지 1200×630
+  robots.txt / sitemap.xml       구글·네이버(Yeti)·다음(Daum) 검색엔진 안내
+  rss.xml                        네이버 서치어드바이저 수집 가속용 RSS 2.0 피드
+  .nojekyll                      GitHub Pages에서 Jekyll 처리 건너뛰기 (삭제하지 마세요)
+  README.txt                     이 문서
+  qa_platform_*.png              모바일·데스크톱 QA 스크린샷 3장
+
+■ v1.2.1 교정 (2027-01-01) — v1.2.0 배포 전 P0 점검 반영
+  · 반송 이메일 제거 — 반송되는 dtshappy.org 계정 주소 → rlatndhkss79@gmail.com (본문·mailto·JSON-LD·복사 버튼·README 전부)
+  · 조례 표기 통일 — 지자체·교육청 수로 보이던 156 표기를 「전국 지원조례 156개」(법인 조례 모니터링, 2026.12)로 정리. 보급망 수치로 쓰지 않습니다.
+  · 미확인 세부 수치 보수화 — 예룸·예하 연도별 분해 수치 삭제(2015~2026 누적 943명만 표기),
+    「12년 연속 위탁 우수기관」을 「12년 연속 서울시교육청 위탁 대안교육기관(2026년 우수기관)」으로 분리,
+    밈센터 「2027~2029 재위탁」에는 서울시 공고 제2026-3454호(2026.12.15) 근거를 덧붙임,
+    기부금 세제 문구에는 「세부 손금산입·세액공제 한도는 기부 주체의 세무 확인 권장」 안내를 보탬
+  · 거버넌스 — 이사장 지우영(예하예술학교 교장) 우선 표기로 정리, sw.js CACHE_NAME v1.2.1 갱신(소식지 페이지 오프라인 캐시 포함)
+
+■ v1.2.0 변경 (2027-01-01)
+  · 기업 ESG · 지자체 3분 팩트 전용 페이지(/esg/index.html) 신설 — 국내 최초 5대 기록 타임라인,
+    지정기부금 세제·투명성 보증, ESG KPI 패키지 필터, 외국계 본사 보고용 영문 프로필 1클릭 복사,
+    국문 품의 요약 복사, 1장 요약서 인쇄/PDF 저장 지원
+  · 소식지 제1호(/newsletter/2027-01/index.html) HTML 기사 페이지 신설 (Article JSON-LD 포함)
+  · 구글·네이버·다음 3사 SEO 보강 — 확장 JSON-LD @graph(NGO·EducationalOrganization·WebSite·FAQPage),
+    네이버용 rss.xml 신설, robots.txt(Yeti·Daum) 및 sitemap.xml 3개 URL 반영, 로고 alt 및 H1 검색어 보강
+  · 복사방지 범위 합리화 — 『예술로 해바라기』 체험관(#sunflower) 저작권 보호는 유지하고,
+    기업 담당자·기자가 법인명·사업자번호(217-82-06670)·주요 지표를 품의서에 복사할 수 있도록 허용
+  · manifest.webmanifest에서 비의료 기관 정체성에 맞지 않는 "health" 카테고리 제거, sw.js v1.2.0 갱신
 
 ■ v1.1.0 변경 (2026-12-29)
   · 공식 브랜드 문구 반영 — 「국내 최초 경계선지능(느린학습자) 전문 비영리 사단법인 디티에스행복들고나」
     (히어로 · meta description · og/twitter description)
-  · 사실 오류 교정 — 「전국 156개 지자체·16개 교육청 보급」은 BIF-S 보급이 아니라 법인 조례 모니터링
+  · 사실 오류 교정 — 「전국 지원조례 156개」는 BIF-S 보급망 수치가 아니라 법인 조례 모니터링
     (2026.12) 기준 조례 수이므로, BIF-S 소개와 조례 현황을 분리해 표기했습니다.
   · 「마음닿는 말」 브랜드명 반영 — 『예술로 해바라기』 큰글씨 모드 이름과 저작권 표기
   · 아직 공개 승인 전인 「마음닿는 말 바꾸기(#easyconv)」·「정서안정 클래식 처방전(#classic)」 코너와
@@ -55,21 +75,13 @@
   · 화면의 문구·이미지·구성에는 복사·우클릭·드래그 방지 스크립트와 저작권 표시가 들어 있습니다
     (입력칸·문의 문구 영역은 복사 가능).
 
-■ GitHub Pages에 처음 올리기 (저장소는 아직 없음 — 2026-12-26 확인)
-  GitHub에서 rlatndhkss79-commits 계정에 공개 저장소 dtshappy-platform 을 만든 뒤, 이 폴더에서:
+■ GitHub Pages (이미 배포 중 — 2027-01-01 확인)
+  저장소: https://github.com/rlatndhkss79-commits/dtshappy-platform (공개 · main / (root) 배포)
+  이 폴더의 파일을 저장소에 복사한 뒤 commit → push 하면 GitHub Pages가 자동으로 다시 배포합니다.
 
-    cd work/dtshappy-platform-pwa
-    git init -b main
-    git add .
-    git commit -m "사단법인 디티에스행복들고나 · 경계선지능 통합 플랫폼 PWA v1.0.0"
-    git remote add origin https://github.com/rlatndhkss79-commits/dtshappy-platform.git
-    git push -u origin main
-
-  그다음 저장소 Settings → Pages → Source: Deploy from a branch → main / (root) 로 저장하면
-  1~2분 안에 https://rlatndhkss79-commits.github.io/dtshappy-platform/ 이 열립니다.
-  (명령줄로 한 번에:
-     gh repo create rlatndhkss79-commits/dtshappy-platform --public --source=. --push
-     gh api -X POST repos/rlatndhkss79-commits/dtshappy-platform/pages -f "source[branch]=main" -f "source[path]=/")
+    git add index.html esg/index.html newsletter/2027-01/index.html robots.txt sitemap.xml rss.xml manifest.webmanifest sw.js README.txt
+    git commit -m "v1.2.1: P0 교정판"
+    git push origin main
 
   모든 경로가 상대 경로(./)라서 하위 주소(/dtshappy-platform/)에서도 그대로 동작합니다.
 
@@ -80,6 +92,6 @@
   4) 휴대폰에서 이미 설치한 앱은 한두 번 열면 새 버전으로 바뀝니다.
 
 ■ 문의
-  사단법인 디티에스행복들고나 · 02-936-7259 · rlatndhkss@dtshappy.org · https://www.dtshappy.org
+  사단법인 디티에스행복들고나 · 02-936-7259 · rlatndhkss79@gmail.com · https://www.dtshappy.org
   지정기부금단체 · 사업자등록번호 217-82-06670
   © 사단법인 디티에스행복들고나 · 무단 복제 및 상업적 도용 금지

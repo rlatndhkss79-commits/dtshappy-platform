@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>사단법인 디티에스행복들고나 · 경계선지능 통합 플랫폼</title>
+    <link>https://rlatndhkss79-commits.github.io/dtshappy-platform/</link>
+    <description>국내 최초 경계선지능(느린학습자) 전문 비영리 사단법인 디티에스행복들고나 공식 소식, 예룸·예하예술학교, 유센터, 『예술로 해바라기』, 기업 ESG 파트너십 안내.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <atom:link href="https://rlatndhkss79-commits.github.io/dtshappy-platform/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>기업 ESG · 지자체 파트너십 3분 팩트 페이지 오픈 — 사단법인 디티에스행복들고나</title>
+      <link>https://rlatndhkss79-commits.github.io/dtshappy-platform/esg/</link>
+      <guid isPermaLink="true">https://rlatndhkss79-commits.github.io/dtshappy-platform/esg/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>국내 최초 경계선지능 전문 비영리법인(지정기부금단체·217-82-06670). 예룸·예하예술학교 누적 943명, 자치구 최초 청년 유센터 아트팜, 『예술로 해바라기』 25차시, 측정 가능한 ESG KPI와 외국계 본사 보고용 영문 프로필을 3분 안에 확인하세요.</description>
+    </item>
+    <item>
+      <title>사단법인 디티에스행복들고나 소식지 제1호 (2027 신년호)</title>
+      <link>https://rlatndhkss79-commits.github.io/dtshappy-platform/newsletter/2027-01/</link>
+      <guid isPermaLink="true">https://rlatndhkss79-commits.github.io/dtshappy-platform/newsletter/2027-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>2027년 새해를 맞아 천천히자람센터(아동), 예룸·예하예술학교(청소년), 유센터·아트팜(청년), 밈센터(평생교육 2027~2029 재위탁 선정)로 이어지는 전 생애 지원 소식을 전합니다.</description>
+    </item>
+    <item>
+      <title>경계선지능(느린학습자) 전 생애 통합 플랫폼 안내 — 무료 자가체크·『예술로 해바라기』 체험관</title>
+      <link>https://rlatndhkss79-commits.github.io/dtshappy-platform/</link>
+      <guid isPermaLink="true">https://rlatndhkss79-commits.github.io/dtshappy-platform/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>비의료·참고용 가정용 10문항 자가체크, 『예술로 해바라기』 3단계 쉬운글·음성 체험관, 국내 최초 BIF-S 선별검사 및 전 생애 4대 거점 안내.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
 Sitemap: https://rlatndhkss79-commits.github.io/dtshappy-platform/sitemap.xml
