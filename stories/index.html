@@ -63,16 +63,21 @@
     },
     {
       "@type": "ItemList",
-      "name": "순수 손그림책 신작 애니메이션 2편 (대표 추천)",
+      "name": "순수 손그림책 신작 애니메이션 2편 (YouTube @dts4009 공개)",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@type": "CreativeWork",
-            "name": "『새 신』 손그림책 애니메이션",
+            "@type": "VideoObject",
+            "name": "『새 신』 신작 손그림책 애니메이션 (쇼츠 · 65.5초)",
             "description": "글·그림 임○○(예하예술학교). 65.5초. 내 발에 맞는 신발을 찾는 과정을 꿈과 진로에 빗댄 순수 손그림책 애니메이션.",
             "genre": "손그림책 애니메이션",
+            "duration": "PT65.5S",
+            "uploadDate": "2027-01-02",
+            "contentUrl": "https://www.youtube.com/shorts/k3B-AErIq1M",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/k3B-AErIq1M",
+            "thumbnailUrl": "https://i.ytimg.com/vi/k3B-AErIq1M/hq2.jpg",
             "image": "https://rlatndhkss79-commits.github.io/dtshappy-platform/stories/posters/saesin_new.jpg",
             "creator": { "@id": "https://www.dtshappy.org/#organization" }
           }
@@ -81,10 +86,15 @@
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@type": "CreativeWork",
-            "name": "『붉은 선을 따라서』 손그림책 애니메이션",
+            "@type": "VideoObject",
+            "name": "『붉은 선을 따라서』 신작 손그림책 애니메이션 (쇼츠 · 53.5초)",
             "description": "글 김주현 · 그림 임○○(예하예술학교). 53.5초. 정해진 붉은 선을 자르고 선이 잘린 자리에서 피어나는 봄과 새싹을 마주하는 순수 손그림책 애니메이션.",
             "genre": "손그림책 애니메이션",
+            "duration": "PT53.5S",
+            "uploadDate": "2027-01-02",
+            "contentUrl": "https://www.youtube.com/shorts/O4hVR5LU5mY",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/O4hVR5LU5mY",
+            "thumbnailUrl": "https://i.ytimg.com/vi/O4hVR5LU5mY/hq2.jpg",
             "image": "https://rlatndhkss79-commits.github.io/dtshappy-platform/stories/posters/redline_new.jpg",
             "creator": { "@id": "https://www.dtshappy.org/#organization" }
           }
@@ -264,8 +274,19 @@ img{max-width:100%;height:auto}
   padding:5px 12px;border-radius:999px;margin-top:8px;line-height:1.5;
 }
 .status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+.status-live{color:var(--forest);background:rgba(35,78,63,.1)}
+.status-live::before{background:var(--forest-3)}
 .new-go{margin-top:auto;padding-top:10px;font-size:.9rem;font-weight:700;color:var(--forest)}
 .new-card:hover .new-go{text-decoration:underline}
+.short-frame{
+  position:relative;width:min(100%,318px);margin:0 auto;aspect-ratio:9/16;
+  border-radius:12px;overflow:hidden;background:#1A3D31;
+  box-shadow:0 14px 32px rgba(31,36,33,.18);
+}
+.short-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.new-mat img.print-only{display:none}
+.new-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.new-actions .btn{flex:0 0 auto}
 
 /* 02 GALLERY — 원화 갤러리 */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
@@ -437,8 +458,9 @@ img{max-width:100%;height:auto}
   .plate figcaption{font-size:.66rem;padding:6px 2px 7px}
 }
 @media print{
-  .topbar,.hero-actions,.new-go,.watch-foot .btn,.cta-actions,.gallery-hint{display:none!important}
-  .video{display:none}
+  .topbar,.hero-actions,.new-go,.new-actions,.watch-foot .btn,.cta-actions,.gallery-hint{display:none!important}
+  .video,.short-frame{display:none}
+  .new-mat img.print-only{display:block!important}
   body{background:#fff}
 }
 </style>
@@ -499,12 +521,12 @@ img{max-width:100%;height:auto}
       </div>
       <div class="fact-strip" aria-label="상영관 핵심 안내">
         <div class="fact-box">
-          <b>신작 2편</b>
-          <span>『새 신』 65.5초 · 『붉은 선을 따라서』 53.5초 — 순수 손그림 애니메이션</span>
+          <b>신작 2편 공개</b>
+          <span>『새 신』 65.5초 · 『붉은 선을 따라서』 53.5초 — 순수 손그림 애니메이션 · YouTube @dts4009</span>
         </div>
         <div class="fact-box">
-          <b>공개 시청 2편</b>
-          <span>가로 본편 1:14 · 1:27 — YouTube @dts4009 공개</span>
+          <b>공개 영상 4편</b>
+          <span>신작 쇼츠 2편(1:06 · 0:54) + 가로 본편 2편(1:14 · 1:27) — YouTube @dts4009 공개</span>
         </div>
         <div class="fact-box">
           <b>국내 최초 · 2013~</b>
@@ -524,37 +546,49 @@ img{max-width:100%;height:auto}
       <header class="sec-head">
         <p class="kicker dark">01 · Track A — 순수 손그림책 · New Release</p>
         <h2 id="newTitle">신작 애니메이션 2편</h2>
-        <p>지금 막 완성된 가장 새로운 두 이야기입니다. 카드를 누르면 아래 ‘가로 본편’으로 부드럽게 이어집니다.</p>
+        <p>2027년 1월 2일 YouTube @dts4009에 공개된 세로형 신작 애니메이션입니다. 카드 안에서 바로 재생하거나 ‘쇼츠로 바로 보기’로 크게 보실 수 있고, 아래 ‘가로 본편’에서는 16:9 전체 영상을 이어서 보실 수 있습니다.</p>
       </header>
 
       <div class="new-grid">
-        <a class="new-card" href="#watch-saesin" aria-label="『새 신』 가로 본편으로 이동">
+        <article class="new-card" id="new-saesin">
           <div class="new-mat">
-            <img src="posters/saesin_new.jpg" width="900" height="1156" alt="『새 신』 손그림책 표지 — 노란 수채화와 손그림 운동화" loading="lazy">
+            <div class="short-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/k3B-AErIq1M" title="『새 신』 신작 손그림책 애니메이션 65.5초 — YouTube @dts4009" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <img class="print-only" src="posters/saesin_new.jpg" width="900" height="1156" alt="『새 신』 손그림책 표지 — 노란 수채화와 손그림 운동화">
           </div>
           <div class="new-body">
             <span class="plate-no">New Animation · ①</span>
             <h3>『새 신』</h3>
-            <p class="new-meta">65.5초 · 글·그림 임○○ · 예하예술학교</p>
+            <p class="new-meta">65.5초 (쇼츠 1:06) · 글·그림 임○○ · 예하예술학교</p>
             <p class="new-desc">내 발에 맞는 신발을 찾아가는 과정 — 꿈과 진로를 찾아가는 일과 참 닮은, 노란 수채화 가득한 이야기.</p>
-            <p class="status">공개 업로드 검수 중 · 아래 가로 본편 바로 재생 가능</p>
-            <span class="new-go">『새 신』 가로 본편 보기 ↓</span>
+            <p class="status status-live">YouTube @dts4009 공개 · 2027.01.02</p>
+            <div class="new-actions">
+              <a class="btn btn-primary btn-sm" href="https://www.youtube.com/shorts/k3B-AErIq1M" target="_blank" rel="noopener">▶ 쇼츠로 바로 보기 ↗</a>
+              <a class="btn btn-line btn-sm" href="#watch-saesin">가로 본편 보기 ↓</a>
+            </div>
           </div>
-        </a>
+        </article>
 
-        <a class="new-card" href="#watch-redline" aria-label="『붉은 선을 따라서』 가로 본편으로 이동">
+        <article class="new-card" id="new-redline">
           <div class="new-mat">
-            <img src="posters/redline_new.jpg" width="900" height="1156" alt="『붉은 선을 따라서』 손그림책 표지 — 붉은 선을 따라 걷는 연필 소녀" loading="lazy">
+            <div class="short-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/O4hVR5LU5mY" title="『붉은 선을 따라서』 신작 손그림책 애니메이션 53.5초 — YouTube @dts4009" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <img class="print-only" src="posters/redline_new.jpg" width="900" height="1156" alt="『붉은 선을 따라서』 손그림책 표지 — 붉은 선을 따라 걷는 연필 소녀">
           </div>
           <div class="new-body">
             <span class="plate-no">New Animation · ②</span>
             <h3>『붉은 선을 따라서』</h3>
-            <p class="new-meta">53.5초 · 글 김주현 · 그림 임○○ · 예하예술학교</p>
+            <p class="new-meta">53.5초 (쇼츠 0:54) · 글 김주현 · 그림 임○○ · 예하예술학교</p>
             <p class="new-desc">정해 준 붉은 선을 따라 달리던 걸음을 멈추고, 선을 자른 자리에서 피어나는 봄과 새싹을 마주하는 이야기.</p>
-            <p class="status">공개 업로드 검수 중 · 아래 가로 본편 바로 재생 가능</p>
-            <span class="new-go">『붉은 선을 따라서』 가로 본편 보기 ↓</span>
+            <p class="status status-live">YouTube @dts4009 공개 · 2027.01.02</p>
+            <div class="new-actions">
+              <a class="btn btn-primary btn-sm" href="https://www.youtube.com/shorts/O4hVR5LU5mY" target="_blank" rel="noopener">▶ 쇼츠로 바로 보기 ↗</a>
+              <a class="btn btn-line btn-sm" href="#watch-redline">가로 본편 보기 ↓</a>
+            </div>
           </div>
-        </a>
+        </article>
       </div>
     </div>
   </section>
@@ -649,9 +683,9 @@ img{max-width:100%;height:auto}
   <section class="section" id="watch" aria-labelledby="watchTitle">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker dark">03 · Track A — 순수 손그림책 · Watch Now</p>
-        <h2 id="watchTitle">지금 바로 시청하기 — 가로 본편 2편</h2>
-        <p>YouTube @dts4009에 공개된 가로 본편입니다. PC·모바일 모두 16:9로 깨짐 없이 바로 재생됩니다.</p>
+        <p class="kicker dark">03 · Track A — 순수 손그림책 · 가로 본편 (보조)</p>
+        <h2 id="watchTitle">가로 본편 2편 — 스크린에 띄워 바로 보는 전체 영상</h2>
+        <p>위 신작 애니메이션 두 편의 가로형 전체 영상입니다. 행사장 스크린·발표 자료에 16:9로 띄워 보내기 좋은 보조 카드이며, PC·모바일 모두 깨짐 없이 바로 재생됩니다. (YouTube @dts4009 공개)</p>
       </header>
 
       <div class="watch-grid">
@@ -824,7 +858,7 @@ img{max-width:100%;height:auto}
           <span class="poss-no">02</span>
           <h3>1분으로 전하는 임직원·고객 공감</h3>
           <p>긴 보고서 대신 <b>1분 안팎의 순수 손그림 영상</b>으로 <b>사내 뉴스레터·신입 온보딩·ESG 캠페인</b>에서 누구나 쉽게 공감할 수 있습니다.</p>
-          <p class="fine">가로 본편 1:14 · 1:27 — YouTube @dts4009 공개</p>
+          <p class="fine">신작 쇼츠 65.5초 · 53.5초 / 가로 본편 1:14 · 1:27 — YouTube @dts4009 공개</p>
         </article>
 
         <article class="poss-card">
