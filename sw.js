@@ -63,8 +63,15 @@ self.addEventListener('fetch', function (event) {
         }
         return res;
       }).catch(function () {
-        return caches.match('./index.html').then(function (hit) {
-          return hit || caches.match('./') || new Response('오프라인 상태입니다.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+        return caches.match(req).then(function (hit) {
+          if (hit) return hit;
+          var alt = null;
+          if (/\/stories\/?$/.test(url.pathname)) alt = './stories/index.html';
+          else if (/\/esg\/?$/.test(url.pathname)) alt = './esg/index.html';
+          else if (/\/newsletter\/2027-01\/?$/.test(url.pathname)) alt = './newsletter/2027-01/index.html';
+          return (alt ? caches.match(alt) : Promise.resolve(null)).then(function (h) {
+            return h || caches.match('./index.html') || caches.match('./') || new Response('오프라인 상태입니다.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+          });
         });
       })
     );
